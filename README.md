@@ -128,20 +128,9 @@ php artisan serve
 
 ---
 
-**Color Key:**
-- 🔵 **Blue**: Basic CRUD Operations
-- 🟢 **Green**: Validation & Integrity
-- 🟠 **Orange**: 1-Many Relationships
-- 🟣 **Purple**: Many-to-Many Relationships
-- 🔴 **Red**: Authentication & Security
-- 🟦 **Teal**: Layout & Dashboard
-
----
-
 ## 👨‍💻 Author
 
 **Hasan Younis Sammour**  
-Laravel Authentication & Authorization Implementation  
 🔗 GitHub: [https://github.com/HasanSammour](https://github.com/HasanSammour)  
 📧 Email: hasansammour01@gmail.com  
 🎓 University Training – Laravel {Back-End} Development
